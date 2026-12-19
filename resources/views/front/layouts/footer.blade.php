@@ -185,7 +185,7 @@
     <hr class="ad-divider">
 
     <div class="ad-label">जोड़ी रेट</div>
-    <div class="ad-rate">10 के 970</div>
+    <div class="ad-rate">10 के 9600</div>
 
     <div class="ad-label">हरफ रेट</div>
     <div class="ad-rate">100 के 960</div>
